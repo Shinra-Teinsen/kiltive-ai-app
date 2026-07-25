@@ -1,0 +1,325 @@
+/* =====================================
+   KILTIVE AI - RESPONSIVE DESIGN
+   Mobile / Tablet / Desktop
+===================================== */
+
+
+/* =====================================
+   1. LARGE DESKTOP
+   +1200px
+===================================== */
+
+@media (min-width:1200px){
+
+    .dashboard-grid{
+
+        grid-template-columns:repeat(4,1fr);
+
+    }
+
+
+    .navbar{
+
+        padding:20px 60px;
+
+    }
+
+
+    .container{
+
+        max-width:1200px;
+
+        margin:auto;
+
+    }
+
+}
+
+
+
+/* =====================================
+   2. DESKTOP / LAPTOP
+   992px - 1199px
+===================================== */
+
+
+@media (max-width:1199px){
+
+
+    .dashboard-grid{
+
+        grid-template-columns:repeat(3,1fr);
+
+    }
+
+
+    .card{
+
+        padding:18px;
+
+    }
+
+
+}
+
+
+
+/* =====================================
+   3. TABLET
+   768px - 991px
+===================================== */
+
+
+@media (max-width:991px){
+
+
+    /* Dashboard */
+
+    .dashboard-grid{
+
+
+        grid-template-columns:repeat(2,1fr);
+
+
+    }
+
+
+
+    /* Navbar */
+
+
+    .navbar{
+
+
+        padding:15px 20px;
+
+
+    }
+
+
+
+    .nav-links{
+
+
+        gap:15px;
+
+
+    }
+
+
+
+
+    /* Text */
+
+    h1{
+
+        font-size:32px;
+
+    }
+
+
+
+    h2{
+
+        font-size:26px;
+
+    }
+
+
+
+    /* Cards */
+
+    .card{
+
+
+        padding:15px;
+
+
+    }
+
+
+
+}
+
+
+
+/* =====================================
+   4. MOBILE
+   576px - 767px
+===================================== */
+
+
+@media (max-width:767px){
+
+
+
+    /* Dashboard yon sèl kolòn */
+
+    .dashboard-grid{
+
+
+        grid-template-columns:1fr;
+
+
+    }
+
+
+
+
+    /* Navbar */
+
+    .navbar{
+
+
+        flex-direction:column;
+
+        gap:15px;
+
+
+    }
+
+
+
+    .nav-links{
+
+
+        width:100%;
+
+        justify-content:space-around;
+
+
+    }
+
+
+
+
+    /* Buttons */
+
+
+    .btn{
+
+
+        width:100%;
+
+
+    }
+
+
+
+
+
+    /* Profile */
+
+
+    .profile{
+
+
+        flex-direction:column;
+
+        text-align:center;
+
+
+    }
+
+
+
+
+
+    /* Chat */
+
+
+    .message{
+
+
+        max-width:90%;
+
+
+    }
+
+
+
+
+    /* Upload */
+
+
+    .upload-box{
+
+
+        padding:20px;
+
+
+    }
+
+
+
+}
+
+
+
+/* =====================================
+   5. SMALL PHONES
+   <576px
+===================================== */
+
+
+@media (max-width:575px){
+
+
+
+    body{
+
+
+        font-size:14px;
+
+
+    }
+
+
+
+
+    .logo{
+
+
+        font-size:20px;
+
+
+    }
+
+
+
+
+    .card-title{
+
+
+        font-size:18px;
+
+
+    }
+
+
+
+
+    .btn{
+
+
+        font-size:14px;
+
+        padding:10px 15px;
+
+
+    }
+
+
+
+
+    .navbar{
+
+
+        padding:10px;
+
+
+    }
+
+
+
+}
